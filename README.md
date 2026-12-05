@@ -25,6 +25,9 @@ Database migrations are in `supabase/migrations`.
 
 Personal project, built to practice frontend development with a real backend.
 
+Personal project, built to practice frontend development with a real backend.## Languages
+
+
 ## Author
 
 Daler Davronov
